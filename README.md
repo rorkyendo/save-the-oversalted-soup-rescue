@@ -9,12 +9,12 @@ entered in the make.fun bounty
 [Save the Oversalted Soup](https://make.fun/c/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e).
 
 > 1. Ladle out one-third of the soup (about 4 cups from a 12-cup pot) into a jar; freeze it later as salty seasoning for a future unsalted soup.
-> 2. Replace it with 4 cups water or unsalted stock, plus 2 cups rinsed unsalted beans or frozen vegetables. Simmer 8 minutes.
+> 2. Replace it with 4 cups water or unsalted stock, plus 2 cups no-salt-added beans (rinsed) or frozen vegetables. Simmer 8 minutes.
 > 3. Stir in 1 tablespoon olive oil, 1 teaspoon lemon juice or vinegar, and chopped herbs. Taste; if still salty, swap out 2 more cups for water and simmer 3 minutes.
 > 4. Serve over plain rice, pasta, or bread, with no salty toppings.
 > Why it works: dilution and unsalted bulk lower the salt in every spoonful, while acid, fat, and starch soften how salty it tastes.
 
-116 words, 630 characters — inside the 120-word
+116 words, 637 characters — inside the 120-word
 brief and the 780-character gate. It dilutes instead of trusting the
 potato myth, adds unsalted bulk, balances with acid and fat, serves
 over plain starch, and freezes the removed third as seasoning for a
